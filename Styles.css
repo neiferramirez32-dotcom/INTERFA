@@ -1,0 +1,124 @@
+.flex-container {
+  display: flex;
+  flex-direction: row-reverse;
+  
+    height: 50px;
+}
+
+.flex-container > div {
+  background-color: white;
+  width: 190px;
+  margin: 12px;
+  text-align: center;
+  line-height: 190px;
+  font-size: 70px;
+}
+.presentacion {
+  display: flex;
+  justify-content: center;
+ 
+  margin: 30px;
+
+}
+
+.presentacion > div {
+  
+  width: 50%;
+  margin: 30px;
+  text-align: center;
+  line-height: 100px;
+  font-size: 40px;
+  
+}
+.dedicar {
+  display: flex;
+  justify-content: center;
+  
+  margin: 30px;
+}
+
+.dedicar > div {
+  
+  width: 50%;
+  margin: 30px;
+  text-align: center;
+  line-height: 100px;
+  font-size: 40px;
+}
+.abajo {
+  display: flex;
+  justify-content: center;
+  ;
+}
+
+.abajo > div {
+
+  width: 100px;
+  margin: 10px;
+  text-align: center;
+  line-height: 75px;
+  font-size: 30px;
+}
+@media (max-width: 900px) {
+  .flex-container {
+    flex-direction: column;
+    align-items: center;
+  }
+  .presentacion {
+    flex-direction: column;
+    text-align: center;
+  }
+  .presentacion img {
+    width: 70vw;
+    max-width: 300px;
+  }
+  .dedicar {
+    flex-direction: column;
+    align-items: center;
+  }
+  .dedicar img {
+    width: 70vw;
+    max-width: 300px;
+  }
+}
+
+/* Responsive para móviles */
+@media (max-width: 600px) {
+  nav button, nav Button {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+  .presentacion h1 {
+    font-size: 1.2em;
+  }
+  .abajo {
+    flex-direction: column;
+    align-items: center;
+  }
+  .abajo div {
+    margin-bottom: 8px;
+  }
+}
+body {
+  background-image: url('img/feat-1100x572.jpg'); /* Cambia el nombre por el de tu imagen */
+  background-size: cover;      /* Ajusta la imagen para cubrir toda la pantalla */
+  background-repeat: no-repeat;/* Evita que la imagen se repita */
+  background-position: center; /* Centra la imagen */
+}
+.presentacion {
+  color: rgb(255, 255, 255);
+}
+
+.dedicar {
+  color: #ffffff;
+}
+nav button, nav Button {
+  font-size: 2em;      /* Tamaño del texto */
+  padding: 10px 20px;  /* Espaciado interno */
+  width: 150px;        /* Ancho fijo opcional */
+  height: 60px;        /* Alto fijo opcional */
+  border-radius: 15px; /* Bordes redondeados opcional */
+}
+
+
+
